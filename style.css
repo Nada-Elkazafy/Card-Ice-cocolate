@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Lora:ital,wght@0,400..700;1,400..700&family=Purple+Purse&display=swap');
+body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg,#bfa88a,#f3e9dc);
+      
+}
+.main{
+    width: 450px;
+    height: 550px;
+    
+   
+      
+}
+.card{
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+       background-color: #694a2b;
+       border-radius: 12px;
+
+}
+.main:hover .card {
+      transform: rotateY(180deg);
+    }
+.frontFace{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+      padding: 30px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+}
+.imgFront{
+    height: 350px;
+    width: auto;
+    top: 0%;
+    margin: 0;
+    padding: 0;
+}
+.frontFace h2{
+    text-align: center;
+    font-family: "Purple Purse", serif;
+    margin-top: 15px;
+    font-size: 40px;
+
+}
+.frontFace h3{
+    text-align: center;
+}
+.backFace{
+      transform: rotateY(180deg);
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.15);
+      padding: 20px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      font-family: "Poppins", serif;
+      
+}
+.imgBack{
+    width: 150px;
+
+}
+.backFace h3{
+    font-family: "Purple Purse", serif;
+    font-size: 25px;
+}
+.backFace p{
+   font-family: "Purple Purse", serif;
+}
+.backFace p span{
+    font-size: 20px;
+    
+}
+
